@@ -1,0 +1,28 @@
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.GeneratedMSBuildEditorConfig.editorconfig
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.AssemblyInfoInputs.cache
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.AssemblyInfo.cs
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.csproj.CoreCompileInputs.cache
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\bin\Debug\net8.0\week5lab.exe
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\bin\Debug\net8.0\week5lab.deps.json
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\bin\Debug\net8.0\week5lab.runtimeconfig.json
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\bin\Debug\net8.0\week5lab.dll
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\bin\Debug\net8.0\week5lab.pdb
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.dll
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\refint\week5lab.dll
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.pdb
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\week5lab.genruntimeconfig.cache
+\\pn-ictfs03.uict.nz\HDrive\23369090\Local\Documents\week5lab\obj\Debug\net8.0\ref\week5lab.dll
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\bin\Debug\net8.0\week5lab.exe
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\bin\Debug\net8.0\week5lab.deps.json
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\bin\Debug\net8.0\week5lab.runtimeconfig.json
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\bin\Debug\net8.0\week5lab.dll
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\bin\Debug\net8.0\week5lab.pdb
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.AssemblyInfoInputs.cache
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.AssemblyInfo.cs
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.csproj.CoreCompileInputs.cache
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.dll
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\refint\week5lab.dll
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.pdb
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\week5lab.genruntimeconfig.cache
+C:\Users\itsve\source\repos\Advance Programming\week5lab\week5lab\obj\Debug\net8.0\ref\week5lab.dll
